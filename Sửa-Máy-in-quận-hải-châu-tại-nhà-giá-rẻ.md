@@ -33,7 +33,7 @@ Thời gian nhanh lẹ gọn; đối với việc “sửa máy in quận Hải 
 Nếu sau khi sửa máy in vẫn bị lỗi cũ, chúng tôi sẽ hỗ trợ sửa máy in hoàn toàn miễn phí cho bạn.
 Đối với khu vực quận Hải Châu, khi sử dụng dịch vụ “sửa máy in quận Hải Châu”, chúng tôi sẽ có mặt trong vòng 15 – 30 phút. Nếu có bất kì thay đổi nào, bạn sẽ được báo trước để khỏi mất công chờ đợi.
 Vinh Tín Computer sẽ báo giá trước với bạn khi sửa chữa, cùng với việc bảo hành dịch vụ “sửa máy in quận Hải Châu” và chăm sóc máy sau khi sửa chữa.
-Vì luôn đặt uy tín lên hàng đầu, chúng tôi cam đoan 100% làm bạn hài lòng khi sử dụng dịch vụ “sửa máy in quận Hải Châu” của Vinh Tín Computer.
+Vì luôn đặt uy tín lên hàng đầu, [đổ mực in giá rẻ tận nơi đà nẵng](https://www.linkedin.com/pulse/%C4%91%E1%BB%95-m%E1%BB%B1c-t%E1%BA%A1i-%C4%91%C3%A0-n%E1%BA%B5ng-gi%C3%A1-r%E1%BA%BB-nh%E1%BA%A5t-nguyen-van-hung/) chúng tôi cam đoan 100% làm bạn hài lòng khi sử dụng dịch vụ “sửa máy in quận Hải Châu” của Vinh Tín Computer.
 
 Khách hàng là thượng đế. Tất cả vì lợi ích của khách hàng. Chúng tôi – Vinh Tín Computer đang ngày một hoàn thiện hơn và từng bước phát triển để trở thành một địa điểm sửa máy in quy mô hàng đầu của Việt Nam nói chung và của Đà Nẵng nói riêng.
 
